@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large local artifacts
+data/raw/*.csv
+data/processed/merged_sales_data.csv
+data/processed/test_predictions.csv
+data/processed/baseline_test_predictions.csv
+data/processed/scenario_detail.csv
+models/*.joblib
+reports/figures/*.png
+
+# Keep folder structure
+!data/raw/README.md
+!data/processed/.gitkeep
+!models/.gitkeep
+!reports/figures/.gitkeep
