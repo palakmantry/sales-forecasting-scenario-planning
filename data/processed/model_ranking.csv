@@ -1,0 +1,4 @@
+model,WMAPE
+hist_gradient_boosting,9.34625594679112
+ridge_regression,10.707645935074575
+seasonal_naive,10.858560731183402

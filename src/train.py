@@ -35,7 +35,7 @@ def main() -> None:
     # --------------------------------------------------------------------------
     # 1. Download and merge data
     # --------------------------------------------------------------------------
-    download_data_main(force=False)
+    download_data_main()
 
     train_raw, features_raw, stores_raw = load_raw_data()
     full_df = merge_datasets(train_raw, features_raw, stores_raw)
